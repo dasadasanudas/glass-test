@@ -1,0 +1,99 @@
+/Users/runner/work/_temp/uiax/wall_bands.png 4881
+/Users/runner/work/_temp/uiax/wall_tiles.png 16951
+/Users/runner/work/_temp/uiax/wall_check.png 8979
+RT=false RM=false
+
+menu bar item Apple of menu bar 1 of application process Finder
+menu Apple_light 04:00:10
+menu bar item Finder of menu bar 1 of application process Finder
+menu Finder_light 04:00:14
+menu bar item File of menu bar 1 of application process Finder
+menu File_light 04:00:18
+menu bar item Edit of menu bar 1 of application process Finder
+menu Edit_light 04:00:22
+menu bar item View of menu bar 1 of application process Finder
+menu View_light 04:00:26
+menu bar item Go of menu bar 1 of application process Finder
+menu Go_light 04:00:30
+menu bar item Window of menu bar 1 of application process Finder
+menu Window_light 04:00:35
+menu bar item Help of menu bar 1 of application process Finder
+menu Help_light 04:00:39
+Finder window id 77
+menu bar item File of menu bar 1 of application process Finder
+menu File_win_light 04:00:46
+menu bar item View of menu bar 1 of application process Finder
+menu View_win_light 04:00:50
+menu bar item Go of menu bar 1 of application process Finder
+menu Go_win_light 04:00:55
+
+68:146: execution error: System Events got an error: Can’t get menu bar 1 of process "ControlCenter". Invalid index. (-1719)
+68:144: execution error: System Events got an error: Can’t get menu bar 1 of process "ControlCenter". Invalid index. (-1719)
+mode light done 04:01:11
+
+menu bar item Apple of menu bar 1 of application process Finder
+menu Apple_dark 04:01:20
+menu bar item Finder of menu bar 1 of application process Finder
+menu Finder_dark 04:01:24
+menu bar item File of menu bar 1 of application process Finder
+menu File_dark 04:01:28
+menu bar item Edit of menu bar 1 of application process Finder
+menu Edit_dark 04:01:32
+menu bar item View of menu bar 1 of application process Finder
+menu View_dark 04:01:36
+menu bar item Go of menu bar 1 of application process Finder
+menu Go_dark 04:01:40
+menu bar item Window of menu bar 1 of application process Finder
+menu Window_dark 04:01:44
+menu bar item Help of menu bar 1 of application process Finder
+menu Help_dark 04:01:48
+Finder window id 143
+menu bar item File of menu bar 1 of application process Finder
+menu File_win_dark 04:01:54
+menu bar item View of menu bar 1 of application process Finder
+menu View_win_dark 04:01:58
+menu bar item Go of menu bar 1 of application process Finder
+menu Go_win_dark 04:02:02
+
+68:146: execution error: System Events got an error: Can’t get menu bar 1 of process "ControlCenter". Invalid index. (-1719)
+68:144: execution error: System Events got an error: Can’t get menu bar 1 of process "ControlCenter". Invalid index. (-1719)
+mode dark done 04:02:18
+total 552
+drwxr-xr-x  18 runner  staff    576 Dec  9 04:00 .
+drwxr-xr-x  11 runner  staff    352 Dec  9 03:59 ..
+-rw-r--r--   1 runner  staff     56 Dec  9 04:00 bar_ControlCenter.txt
+-rw-r--r--   1 runner  staff     56 Dec  9 04:00 bar_SystemUIServer.txt
+-rw-r--r--   1 runner  staff     56 Dec  9 04:00 cc.txt
+-rw-r--r--   1 runner  staff   1038 Dec  9 04:00 finder_app.txt
+-rw-r--r--   1 runner  staff  25806 Dec  9 04:00 finder_window.txt
+-rw-r--r--   1 runner  staff  17549 Dec  9 04:00 menu_Apple_light.txt
+-rw-r--r--   1 runner  staff  17598 Dec  9 04:00 menu_Edit_light.txt
+-rw-r--r--   1 runner  staff  17676 Dec  9 04:00 menu_File_light.txt
+-rw-r--r--   1 runner  staff  23283 Dec  9 04:00 menu_File_win_light.txt
+-rw-r--r--   1 runner  staff  17540 Dec  9 04:00 menu_Finder_light.txt
+-rw-r--r--   1 runner  staff  17616 Dec  9 04:00 menu_Go_light.txt
+-rw-r--r--   1 runner  staff  23265 Dec  9 04:00 menu_Go_win_light.txt
+-rw-r--r--   1 runner  staff  17510 Dec  9 04:00 menu_Help_light.txt
+-rw-r--r--   1 runner  staff  17629 Dec  9 04:00 menu_View_light.txt
+-rw-r--r--   1 runner  staff  23278 Dec  9 04:00 menu_View_win_light.txt
+-rw-r--r--   1 runner  staff  17572 Dec  9 04:00 menu_Window_light.txt
+       1 /Users/runner/work/_temp/uiax/ax/bar_ControlCenter.txt
+       1 /Users/runner/work/_temp/uiax/ax/bar_SystemUIServer.txt
+       1 /Users/runner/work/_temp/uiax/ax/cc.txt
+      20 /Users/runner/work/_temp/uiax/ax/finder_app.txt
+     425 /Users/runner/work/_temp/uiax/ax/finder_window.txt
+     281 /Users/runner/work/_temp/uiax/ax/menu_Apple_light.txt
+     281 /Users/runner/work/_temp/uiax/ax/menu_Edit_light.txt
+     281 /Users/runner/work/_temp/uiax/ax/menu_File_light.txt
+     379 /Users/runner/work/_temp/uiax/ax/menu_File_win_light.txt
+     281 /Users/runner/work/_temp/uiax/ax/menu_Finder_light.txt
+     281 /Users/runner/work/_temp/uiax/ax/menu_Go_light.txt
+     380 /Users/runner/work/_temp/uiax/ax/menu_Go_win_light.txt
+     281 /Users/runner/work/_temp/uiax/ax/menu_Help_light.txt
+     281 /Users/runner/work/_temp/uiax/ax/menu_View_light.txt
+     380 /Users/runner/work/_temp/uiax/ax/menu_View_win_light.txt
+     281 /Users/runner/work/_temp/uiax/ax/menu_Window_light.txt
+    3835 total
+ok Network
+ok Computer
+ok Folder2
