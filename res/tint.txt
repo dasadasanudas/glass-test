@@ -1,0 +1,6 @@
+requested 0.5
+0.5
+Type is float
+after write
+0.5
+Type is float
