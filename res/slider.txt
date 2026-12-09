@@ -1,0 +1,10 @@
+0.5
+Type is float
+slider line (settings_pre_clear): 8	AXSlider			Liquid Glass Tint Amount	0.5		1					608.0	409.0	220.0	16.0
+slider geo 608.0 409.0 220.0 16.0
+drag_to 0 -> NSGlassTintAmount=0
+after (clear): 8	AXSlider			Liquid Glass Tint Amount	0		1					608.0	409.0	220.0	16.0
+slider line (settings_pre_tinted): 8	AXSlider			Liquid Glass Tint Amount	0		1					608.0	409.0	220.0	16.0
+slider geo 608.0 409.0 220.0 16.0
+drag_to 1 -> NSGlassTintAmount=1
+after (tinted): 8	AXSlider			Liquid Glass Tint Amount	1		1					608.0	409.0	220.0	16.0

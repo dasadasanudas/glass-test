@@ -1,0 +1,226 @@
+/Users/runner/work/_temp/gg/wall_bands.png 4881
+/Users/runner/work/_temp/gg/wall_tiles.png 16951
+/Users/runner/work/_temp/gg/wall_check.png 8979
+
+move 500.0 400.0
+menu bar item File of menu bar 1 of application process Finder
+move 851.0 14.0
+down 851.0 14.0
+up 851.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+move 940.0 14.0
+down 940.0 14.0
+up 940.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+Finder window id 68
+
+scenes default_light 04:41:38 tint=0.5
+
+move 500.0 400.0
+menu bar item File of menu bar 1 of application process Finder
+move 851.0 14.0
+down 851.0 14.0
+up 851.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+move 940.0 14.0
+down 940.0 14.0
+up 940.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+Finder window id 96
+
+scenes default_dark 04:42:11 tint=0.5
+move 718.0 417.0
+down 718.0 417.0
+drag 705.0 417.0
+drag 692.0 417.0
+drag 679.0 417.0
+drag 666.0 417.0
+drag 653.0 417.0
+drag 640.0 417.0
+drag 627.0 417.0
+drag 614.0 417.0
+drag 601.0 417.0
+drag 588.0 417.0
+up 588.0 417.0
+
+move 500.0 400.0
+menu bar item File of menu bar 1 of application process Finder
+move 851.0 14.0
+down 851.0 14.0
+up 851.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+move 940.0 14.0
+down 940.0 14.0
+up 940.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+Finder window id 147
+
+scenes clear_light 04:43:18 tint=0
+
+move 500.0 400.0
+menu bar item File of menu bar 1 of application process Finder
+move 851.0 14.0
+down 851.0 14.0
+up 851.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+move 940.0 14.0
+down 940.0 14.0
+up 940.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+Finder window id 175
+
+scenes clear_dark 04:43:54 tint=0
+move 618.0 417.0
+down 618.0 417.0
+drag 641.0 417.0
+drag 664.0 417.0
+drag 687.0 417.0
+drag 710.0 417.0
+drag 733.0 417.0
+drag 756.0 417.0
+drag 779.0 417.0
+drag 802.0 417.0
+drag 825.0 417.0
+drag 848.0 417.0
+up 848.0 417.0
+
+move 500.0 400.0
+menu bar item File of menu bar 1 of application process Finder
+move 851.0 14.0
+down 851.0 14.0
+up 851.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+move 940.0 14.0
+down 940.0 14.0
+up 940.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+Finder window id 226
+
+scenes tinted_light 04:45:04 tint=1
+
+move 500.0 400.0
+menu bar item File of menu bar 1 of application process Finder
+move 851.0 14.0
+down 851.0 14.0
+up 851.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+move 940.0 14.0
+down 940.0 14.0
+up 940.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+Finder window id 254
+
+scenes tinted_dark 04:45:38 tint=1
+
+move 500.0 400.0
+menu bar item File of menu bar 1 of application process Finder
+move 851.0 14.0
+down 851.0 14.0
+up 851.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+move 940.0 14.0
+down 940.0 14.0
+up 940.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+Finder window id 294
+
+scenes t0.25_light 04:46:25 tint=0.25
+
+move 500.0 400.0
+menu bar item File of menu bar 1 of application process Finder
+move 851.0 14.0
+down 851.0 14.0
+up 851.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+move 940.0 14.0
+down 940.0 14.0
+up 940.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+Finder window id 334
+
+scenes t0.75_light 04:47:08 tint=0.75
+total 30216
+drwxr-xr-x  52 runner  staff    1664 Dec  9 04:47 .
+drwxr-xr-x  11 runner  staff     352 Dec  9 04:40 ..
+-rw-r--r--@  1 runner  staff  448347 Dec  9 04:43 cc_clear_dark.png
+-rw-r--r--@  1 runner  staff  459557 Dec  9 04:42 cc_clear_light.png
+-rw-r--r--@  1 runner  staff  482260 Dec  9 04:41 cc_default_dark.png
+-rw-r--r--@  1 runner  staff  494636 Dec  9 04:41 cc_default_light.png
+-rw-r--r--@  1 runner  staff  484685 Dec  9 04:46 cc_t0.25_light.png
+-rw-r--r--@  1 runner  staff  502972 Dec  9 04:46 cc_t0.75_light.png
+-rw-r--r--@  1 runner  staff  471641 Dec  9 04:45 cc_tinted_dark.png
+-rw-r--r--@  1 runner  staff  481580 Dec  9 04:44 cc_tinted_light.png
+-rw-r--r--@  1 runner  staff   98158 Dec  9 04:43 desk_clear_dark.png
+-rw-r--r--@  1 runner  staff   98305 Dec  9 04:42 desk_clear_light.png
+-rw-r--r--@  1 runner  staff  111374 Dec  9 04:41 desk_default_dark.png
+-rw-r--r--@  1 runner  staff  112066 Dec  9 04:41 desk_default_light.png
+-rw-r--r--@  1 runner  staff  109468 Dec  9 04:45 desk_t0.25_light.png
+-rw-r--r--@  1 runner  staff  124206 Dec  9 04:46 desk_t0.75_light.png
+-rw-r--r--@  1 runner  staff  123338 Dec  9 04:45 desk_tinted_dark.png
+-rw-r--r--@  1 runner  staff  124345 Dec  9 04:44 desk_tinted_light.png
+-rw-r--r--@  1 runner  staff  338102 Dec  9 04:43 finder_clear_dark.png
+-rw-r--r--@  1 runner  staff  332769 Dec  9 04:43 finder_clear_light.png
+-rw-r--r--@  1 runner  staff  351306 Dec  9 04:42 finder_default_dark.png
+-rw-r--r--@  1 runner  staff  350624 Dec  9 04:41 finder_default_light.png
+-rw-r--r--@  1 runner  staff  347257 Dec  9 04:46 finder_t0.25_light.png
+-rw-r--r--@  1 runner  staff  364542 Dec  9 04:47 finder_t0.75_light.png
+-rw-r--r--@  1 runner  staff  360117 Dec  9 04:45 finder_tinted_dark.png
+-rw-r--r--@  1 runner  staff  362491 Dec  9 04:45 finder_tinted_light.png
+-rw-r--r--@  1 runner  staff  386181 Dec  9 04:43 menu_File_clear_dark.png
+-rw-r--r--@  1 runner  staff  384094 Dec  9 04:42 menu_File_clear_light.png
+-rw-r--r--@  1 runner  staff  386257 Dec  9 04:41 menu_File_default_dark.png
+-rw-r--r--@  1 runner  staff  379098 Dec  9 04:41 menu_File_default_light.png
+-rw-r--r--@  1 runner  staff  387102 Dec  9 04:46 menu_File_t0.25_light.png
+-rw-r--r--@  1 runner  staff  375101 Dec  9 04:46 menu_File_t0.75_light.png
+-rw-r--r--@  1 runner  staff  345636 Dec  9 04:45 menu_File_tinted_dark.png
+-rw-r--r--@  1 runner  staff  356348 Dec  9 04:44 menu_File_tinted_light.png
+-rw-r--r--@  1 runner  staff  101445 Dec  9 04:43 nc_clear_dark.png
+-rw-r--r--@  1 runner  staff  101959 Dec  9 04:43 nc_clear_light.png
+-rw-r--r--@  1 runner  staff  116842 Dec  9 04:41 nc_default_dark.png
+-rw-r--r--@  1 runner  staff  117474 Dec  9 04:41 nc_default_light.png
+-rw-r--r--@  1 runner  staff  114573 Dec  9 04:46 nc_t0.25_light.png
+-rw-r--r--@  1 runner  staff  127456 Dec  9 04:46 nc_t0.75_light.png
+-rw-r--r--@  1 runner  staff  124778 Dec  9 04:45 nc_tinted_dark.png
+-rw-r--r--@  1 runner  staff  125922 Dec  9 04:44 nc_tinted_light.png
+-rw-r--r--@  1 runner  staff  502631 Dec  9 04:42 settings_clear.png
+-rw-r--r--@  1 runner  staff  497702 Dec  9 04:44 settings_tinted.png
+-rw-r--r--@  1 runner  staff  370526 Dec  9 04:43 spot0_clear_dark.png
+-rw-r--r--@  1 runner  staff  354263 Dec  9 04:43 spot0_clear_light.png
+-rw-r--r--@  1 runner  staff  357490 Dec  9 04:42 spot0_default_dark.png
+-rw-r--r--@  1 runner  staff  287056 Dec  9 04:41 spot0_default_light.png
+-rw-r--r--@  1 runner  staff  371778 Dec  9 04:46 spot0_t0.25_light.png
+-rw-r--r--@  1 runner  staff  384688 Dec  9 04:47 spot0_t0.75_light.png
+-rw-r--r--@  1 runner  staff  404448 Dec  9 04:45 spot0_tinted_dark.png
+-rw-r--r--@  1 runner  staff  383296 Dec  9 04:44 spot0_tinted_light.png
