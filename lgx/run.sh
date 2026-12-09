@@ -6,6 +6,12 @@
 # A commit whose subject starts with [seqanim] runs drag/anim2.sh with results on branch anim2-seq (use with lgx/runner.txt = macos-15).
 # A commit whose subject starts with [press] runs drag/press.sh (toolbar button press videos, branch press-results).
 # A commit whose subject starts with [syms] runs drag/syms.sh (SF Symbols as vector PDFs, branch syms-results).
+# A commit whose subject starts with [gg] runs drag/gg27.sh (macOS 27 glass: metallibs, Liquid Glass slider states, branch gg-<macOS major>; use with lgx/runner.txt = xcode-27).
+if git log -1 --format=%s | grep -q '^\[gg\]'; then
+  bash drag/gg27.sh
+  mkdir -p "$RUNNER_TEMP/lgx-cap"; cp "$RUNNER_TEMP/gg/log.txt" "$RUNNER_TEMP/lgx-cap/" 2>/dev/null
+  exit 0
+fi
 if git log -1 --format=%s | grep -q '^\[live\]'; then
   MINUTES=9 bash live/start.sh
   exit 0
