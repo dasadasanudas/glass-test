@@ -1,0 +1,103 @@
+total 406896
+drwxr-xr-x  6 runner  staff        192 Dec  9 04:09 .
+drwxr-xr-x  9 runner  staff        288 Dec  9 04:09 ..
+-rw-r--r--  1 runner  staff  187612000 Dec  9 04:09 System__Library__Frameworks__QuartzCore.framework__Versions__A__Resources__default.metallib
+-rw-r--r--  1 runner  staff      25459 Dec  9 04:09 System__Library__PrivateFrameworks__CoreUI.framework__Versions__A__Resources__default.metallib
+-rw-r--r--  1 runner  staff   18677280 Dec  9 04:09 System__Library__PrivateFrameworks__RenderBox.framework__Versions__A__Resources__archive.metallib
+-rw-r--r--  1 runner  staff    2009912 Dec  9 04:09 System__Library__PrivateFrameworks__RenderBox.framework__Versions__A__Resources__default.metallib
+/Users/runner/work/_temp/gg/wall_bands.png 4881
+/Users/runner/work/_temp/gg/wall_tiles.png 16951
+/Users/runner/work/_temp/gg/wall_check.png 8979
+RT=false RM=false
+
+move 500.0 400.0
+menu bar item File of menu bar 1 of application process Finder
+move 851.0 14.0
+down 851.0 14.0
+up 851.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+move 940.0 14.0
+down 940.0 14.0
+up 940.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+scenes default_light 04:10:13
+Finder window id 65
+
+move 500.0 400.0
+menu bar item File of menu bar 1 of application process Finder
+move 851.0 14.0
+down 851.0 14.0
+up 851.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+move 940.0 14.0
+down 940.0 14.0
+up 940.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+scenes default_dark 04:10:42
+
+no slider found over AX: trying the Tahoe defaults key
+
+move 500.0 400.0
+menu bar item File of menu bar 1 of application process Finder
+move 851.0 14.0
+down 851.0 14.0
+up 851.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+move 940.0 14.0
+down 940.0 14.0
+up 940.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+scenes key0_light 04:11:29
+
+move 500.0 400.0
+menu bar item File of menu bar 1 of application process Finder
+move 851.0 14.0
+down 851.0 14.0
+up 851.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+move 940.0 14.0
+down 940.0 14.0
+up 940.0 14.0
+move 400.0 500.0
+down 400.0 500.0
+up 400.0 500.0
+scenes key1_light 04:12:00
+total 16800
+drwxr-xr-x  24 runner  staff     768 Dec  9 04:11 .
+drwxr-xr-x  12 runner  staff     384 Dec  9 04:09 ..
+-rw-r--r--@  1 runner  staff  481930 Dec  9 04:10 cc_default_dark.png
+-rw-r--r--@  1 runner  staff  494380 Dec  9 04:10 cc_default_light.png
+-rw-r--r--@  1 runner  staff  613194 Dec  9 04:11 cc_key0_light.png
+-rw-r--r--@  1 runner  staff  615024 Dec  9 04:11 cc_key1_light.png
+-rw-r--r--@  1 runner  staff  111078 Dec  9 04:10 desk_default_dark.png
+-rw-r--r--@  1 runner  staff  111823 Dec  9 04:09 desk_default_light.png
+-rw-r--r--@  1 runner  staff  382183 Dec  9 04:11 desk_key0_light.png
+-rw-r--r--@  1 runner  staff  384501 Dec  9 04:11 desk_key1_light.png
+-rw-r--r--@  1 runner  staff  350550 Dec  9 04:10 finder_window_default_light.png
+-rw-r--r--@  1 runner  staff  385868 Dec  9 04:10 menu_File_default_dark.png
+-rw-r--r--@  1 runner  staff  378683 Dec  9 04:09 menu_File_default_light.png
+-rw-r--r--@  1 runner  staff  497538 Dec  9 04:11 menu_File_key0_light.png
+-rw-r--r--@  1 runner  staff  499987 Dec  9 04:11 menu_File_key1_light.png
+-rw-r--r--@  1 runner  staff  117009 Dec  9 04:10 nc_default_dark.png
+-rw-r--r--@  1 runner  staff  117159 Dec  9 04:10 nc_default_light.png
+-rw-r--r--@  1 runner  staff  508646 Dec  9 04:11 nc_key0_light.png
+-rw-r--r--@  1 runner  staff  508611 Dec  9 04:11 nc_key1_light.png
+-rw-r--r--@  1 runner  staff  508722 Dec  9 04:10 settings_appearance.png
+-rw-r--r--@  1 runner  staff  357469 Dec  9 04:10 spot0_default_dark.png
+-rw-r--r--@  1 runner  staff  292505 Dec  9 04:10 spot0_default_light.png
+-rw-r--r--@  1 runner  staff  414851 Dec  9 04:11 spot0_key0_light.png
+-rw-r--r--@  1 runner  staff  414851 Dec  9 04:11 spot0_key1_light.png
