@@ -16,7 +16,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   mac:
-    runs-on: xcode-27-xlarge
+    runs-on: windows-latest
     timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
