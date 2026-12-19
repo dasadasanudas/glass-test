@@ -1,0 +1,28 @@
+# Live Windows: Actions > live-windows > Run workflow. Add LIVE_WINDOWS_PASSWORD
+# as a repository secret (exactly 8 letters/digits). The link is in the job log.
+# The browser desktop is public while running; VNC authentication uses this password.
+name: live-windows
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: 'Minutes to keep Windows available (max 340)'
+        required: false
+        default: '60'
+permissions:
+  contents: read
+concurrency:
+  group: live-windows
+  cancel-in-progress: true
+jobs:
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Live Windows (link is in the job log)
+        shell: pwsh
+        run: ./live/start-windows.ps1
+        env:
+          LIVE_PASSWORD: ${{ secrets.LIVE_WINDOWS_PASSWORD }}
+          MINUTES: ${{ inputs.minutes }}
